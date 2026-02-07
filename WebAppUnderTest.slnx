@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EPShop/EPShop.csproj" />
+  <Project Path="ProductDataApi/ProductDataApi.csproj" />
+  <Project Path="WebAppUnderTest/WebAppUnderTest.csproj" />
+</Solution>
